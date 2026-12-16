@@ -1,7 +1,12 @@
 <img width="402" height="423" alt="image" src="https://github.com/user-attachments/assets/e18092cf-526a-4226-922f-71c84ad0c3cf" />
 <img width="402" height="562" alt="image" src="https://github.com/user-attachments/assets/cded2264-847e-4c4f-8d21-c15c01732d5c" />
 
-# Anonymous Windows Türkiye / (Anonymous2)
+# Anonymous Windows Turkey
+
+**Published by:** Anonymous — `4n0nym0us-tr`
+**Repository:** https://github.com/4n0nym0us-tr/anonymous-win-turkey
+**Mirror:** https://git.anonsec.tr/anonsec/anonymous-win-turkey
+
 
 Bu programın amacı, Türk kullanıcılar için DPI (Deep Packet Inspection / Derin Paket İncelemesi) tabanlı internet sansürlerini ve kısıtlamalarını atlatmak amacıyla geliştirilmiş olan [zapret-win-bundle](https://github.com/bol-van/zapret-win-bundle) projesinin kullanımını kolaylaştırmaktır.
 
